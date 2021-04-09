@@ -20,11 +20,13 @@ Fitxer CSV amb el resultat final de les dades.
 Imatge PNG amb el resultat gràfic de les dades.
 
 5. README.md
-Document explicatiu del programa
+Document explicatiu del programa.
 
 6. LICENCE
-Llicència del programa
+Llicència del programa.
 
 7. jgarcia_malemanys_PRA1.pdf
-PDF que dóna resposta a les preguntes exposades a la PRA1
+PDF que dóna resposta a les preguntes exposades a la PRA1.
 
+8. covidCAT_per_parts.ipynb
+Programa separat en 3 funcions per ser executat des de Jupyter Notebook.
