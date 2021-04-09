@@ -8,7 +8,7 @@ Es tracta d'un treball en grup corresponent a l'assignatura Tipologia i cicle de
 
 ### Fitxers
 1. covidCAT.py
-/nÉs el programa en llenguatge Python3 a executar.
+És el programa en llenguatge Python3 a executar.
 
 2. requeriments.txt
 Llibreries a tenir instalades per poder executar el codi.
